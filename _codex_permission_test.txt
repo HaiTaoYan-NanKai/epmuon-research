@@ -1,2 +1,0 @@
-GitHub read/write permission test.
-Created by Codex and scheduled for cleanup.
