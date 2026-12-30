@@ -1,3 +1,3 @@
 # EPMuon Research
 
-Private research repository for the EPMuon project.
+Research code and reproducible experiments for the EPMuon project.
