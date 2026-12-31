@@ -2,6 +2,8 @@
 
 ## 6 × RTX 3090 推荐入口
 
+NanoGPT 开跑前请按[数据来源、离线验收与复现步骤](DATA.md)核对 FineWeb-Edu 双域切片。
+
 请先查看[六卡运行与故障恢复指南](SIX_GPU.md)。已进入 `phase2_gpu/` 且已激活 CUDA 版 PyTorch 环境时，直接运行
 
 ```bash

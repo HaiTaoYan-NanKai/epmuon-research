@@ -42,6 +42,12 @@ python -m pip install -r requirements-data.txt
 python prepare_data.py
 ```
 
+请按[双域数据说明](DATA.md)核对离线包。在空闲的 RTX 3090 上运行以下命令，使用实验室原始 ZIP 时可追加 `--archive ~/epmuon-fineweb-edu.zip`。此验收独立于正式实验。
+
+```bash
+python -s verify_nanogpt_data.py --device cuda:0
+```
+
 ## 3. 短测和正式启动
 
 首轮建议先跑短测。短测会准备完整语料、缩短训练和验证，不参与扩卡判定，`HOLD` 是预期状态。看到 `RESULT` 后再启正式实验。
