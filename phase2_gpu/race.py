@@ -61,7 +61,7 @@ def train_for(device, seconds, step_fn, split=False):
     if cuda:
         torch.cuda.synchronize(device)
     start = time.perf_counter()
-    elapsed = 0.
+    elapsed = first_s = 0.
     steps = first = 0
     while elapsed < seconds:
         second = split and elapsed >= seconds * .5
@@ -69,19 +69,36 @@ def train_for(device, seconds, step_fn, split=False):
         if cuda:
             torch.cuda.synchronize(device)
         elapsed = time.perf_counter() - start
-        first += int(not second)
+        if not second:
+            first_s = elapsed
+            first += 1
         steps += 1
-    return steps, elapsed, first
+    return steps, elapsed, first, first_s
 
 
-def screen(args, rows, metric, out):
-    """A screening rule, not a significance test. Never drop a losing seed."""
-    valid = (len(args.seeds) == 3 and set(args.methods) == set(METHODS)
-             and len(rows) == 3 * len(METHODS)
-             and torch.device(args.device).type == "cuda"
-             and all(r["finite"] and abs(r["wall_s"] / args.wallclock_s - 1) <= .01
-                     for r in rows))
-    table = {(r["method"], r["seed"]): r[metric] for r in rows}
+def time_ok(row, seconds, split):
+    def close(value, budget):
+        return abs(float(value) - budget) <= .01 * budget + 1e-9
+    if not close(row["wall_s"], seconds):
+        return False
+    if split:
+        return (int(row["steps_a"]) > 0 and int(row["steps_b"]) > 0
+                and close(row["wall_a_s"], seconds / 2)
+                and close(row["wall_b_s"], seconds / 2)
+                and abs(float(row["wall_s"]) - float(row["wall_a_s"])
+                        - float(row["wall_b_s"])) < 1e-6)
+    return True
+
+
+def screen(args, rows, metric, out, *, eligible=True):
+    """Require a complete paired grid. A three-seed screen is not a significance test."""
+    table = {(r["method"], int(r["seed"])): float(r[metric]) for r in rows}
+    required = {(m, s) for m in METHODS for s in args.seeds}
+    valid = (eligible and len(set(args.seeds)) == len(args.seeds) == 3
+             and set(args.methods) == set(METHODS) and set(table) == required
+             and len(rows) == len(required) and torch.device(args.device).type == "cuda"
+             and all(int(r["finite"]) == 1 and math.isfinite(float(r[metric]))
+                     and time_ok(r, args.wallclock_s, args.task == "nanogpt") for r in rows))
     for name in PROPOSALS:
         if name not in args.methods:
             continue
@@ -90,7 +107,7 @@ def screen(args, rows, metric, out):
             for seed in args.seeds:
                 best = min(table[b, seed] for b in BASELINES)
                 value = table[name, seed]
-                gains.append(1 - value / max(best, 1e-30) if args.task == "pinn" else best - value)
+                gains.append((best - value) / max(best, 1e-30) if args.task == "pinn" else best - value)
         delta = sum(gains) / len(gains) if gains else math.nan
         wins = sum(g > 0 for g in gains)
         status = "HOLD" if not valid else ("GO" if wins == 3 else "NO_GO")

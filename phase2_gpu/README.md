@@ -1,5 +1,17 @@
 # Round 16 · GPU 竞速
 
+## 6 × RTX 3090 推荐入口
+
+请先查看[六卡运行与故障恢复指南](SIX_GPU.md)。已进入 `phase2_gpu/` 且已激活 CUDA 版 PyTorch 环境时，直接运行
+
+```bash
+bash run_6x3090.sh
+```
+
+脚本检查六卡、准备语料，运行高维初筛、两项网络的单独选参与配对确认，归档至 `results/six-*.tar.gz`。用 `--check` 只查卡，`--smoke` 走短流程。正式和短测结果分目录保存。
+
+## 单卡入口
+
 在 Linux 单卡、Python 3.10+、已安装 CUDA 版 PyTorch 2.4+ 的环境中执行。首次准备语料需要访问 Hugging Face 和 GPT-2 词表。三条命令在同一个 Bash 窗口依次运行。
 
 ```bash

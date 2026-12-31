@@ -104,7 +104,7 @@ def run(path, name, lr, args):
                 finite=int(torch.isfinite(logs).all() and torch.isfinite(w).all()))
 
 
-def main():
+def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     add_options(p)
     p.add_argument("--out", default="results/highdim")
@@ -117,7 +117,7 @@ def main():
     p.add_argument("--adam-lrs", type=float, nargs="+", default=[.00005, .0002, .0008, .0032])
     p.add_argument("--dtype", choices=["fp32", "bf16"], default="bf16")
     p.add_argument("--device", default="cuda")
-    args = p.parse_args()
+    args = p.parse_args(argv)
     if (args.steps < 4 or args.pilot_seed in args.seeds or len(set(args.seeds)) != len(args.seeds)
             or len(args.muon_lrs) != len(args.adam_lrs) or min(args.muon_lrs + args.adam_lrs) <= 0):
         p.error("use distinct seeds, at least four steps and equal positive LR grid sizes")

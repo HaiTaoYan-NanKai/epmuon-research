@@ -7,6 +7,10 @@ from torch import nn
 from optimizers import build_optimizer, options
 from race import add_race_args, race, train_for
 
+METRIC = "relative_l2"
+MUON_LRS = [.0005, .002, .008]
+ADAM_LRS = [.0001, .0004, .0016]
+
 
 class SineMLP(nn.Module):
     def __init__(self, layers, width, wave):
@@ -53,7 +57,7 @@ def boundary(n, generator, device):
     return edge
 
 
-def run(method, seed, lr, seconds, args, device, pilot):
+def run(method, seed, lr, seconds, args, device, pilot, warmup_steps=0):
     torch.manual_seed(seed)
     if device.type == "cuda":
         torch.cuda.reset_peak_memory_stats(device)
@@ -82,7 +86,14 @@ def run(method, seed, lr, seconds, args, device, pilot):
         total.add_(last)
         return last
 
-    steps, wall_s, _ = train_for(device, seconds, update)
+    if warmup_steps > 0:
+        for i in range(warmup_steps):
+            update(i, False)
+        if device.type == "cuda":
+            torch.cuda.synchronize(device)
+        return None
+
+    steps, wall_s, _, _ = train_for(device, seconds, update)
     # Independent 2D midpoint grids. All field and residual checks use FP32.
     size = 65 if pilot else 128
     axis = (torch.arange(size, device=device) + .5) / size
@@ -109,7 +120,7 @@ def run(method, seed, lr, seconds, args, device, pilot):
                 finite=int(all(math.isfinite(v) for v in metrics.values())))
 
 
-def main():
+def parse_args(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     add_race_args(p, "pinn", 120, 20, "fp32")
     p.add_argument("--layers", type=int, default=8)
@@ -120,10 +131,15 @@ def main():
     p.add_argument("--interior", type=int, default=4096)
     p.add_argument("--boundary", type=int, default=512)
     p.add_argument("--aux-lr", type=float, default=3e-4)
-    args = p.parse_args()
+    args = p.parse_args(argv)
     if min(args.layers, args.wave) < 2 or min(args.width, args.k_pi, args.interior, args.boundary) <= 0:
         p.error("invalid MLP or PDE dimensions")
-    race(args, run, "relative_l2", [.0005, .002, .008], [.0001, .0004, .0016])
+    return args
+
+
+def main():
+    args = parse_args()
+    race(args, run, METRIC, MUON_LRS, ADAM_LRS)
 
 
 if __name__ == "__main__":

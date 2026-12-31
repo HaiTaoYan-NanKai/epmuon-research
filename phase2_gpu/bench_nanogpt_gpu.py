@@ -17,6 +17,10 @@ if str(SCRIPT_DIR) not in sys.path:
 from optimizers import build_optimizer, options
 from race import race, add_race_args, train_for
 
+METRIC = "val_loss"
+MUON_LRS = [0.003, 0.01, 0.03]
+ADAM_LRS = [1e-4, 3e-4, 1e-3]
+
 
 class Attention(nn.Module):
     def __init__(self, width, heads):
@@ -108,7 +112,7 @@ def evaluate(model, tokens, count, offsets, args, device):
     return float(total / count)
 
 
-def run(method, seed, lr, seconds, args, device, pilot):
+def run(method, seed, lr, seconds, args, device, pilot, warmup_steps=0):
     device = torch.device(device)
     train = [load_tokens(args.train_bin), load_tokens(args.train_bin_b)]
     val = [val_slice(load_tokens(p), pilot) for p in (args.val_bin, args.val_bin_b)]
@@ -152,7 +156,16 @@ def run(method, seed, lr, seconds, args, device, pilot):
         last_loss[j].copy_(loss.detach())
         return loss.detach()
 
-    steps, wall_s, first_steps = train_for(device, seconds, step_fn, split=True)
+    if warmup_steps > 0:
+        if warmup_steps < 2:
+            raise ValueError("NanoGPT warmup needs at least two steps for both domains")
+        for i in range(warmup_steps):
+            step_fn(i, i >= warmup_steps // 2)
+        if device.type == "cuda":
+            torch.cuda.synchronize(device)
+        return None
+
+    steps, wall_s, first_steps, first_s = train_for(device, seconds, step_fn, split=True)
     second_steps = steps - first_steps
     mean_a = float(loss_sum[0]) / max(1, first_steps)
     mean_b = float(loss_sum[1]) / max(1, second_steps)
@@ -168,13 +181,13 @@ def run(method, seed, lr, seconds, args, device, pilot):
         "tokens": steps * args.batch_size * args.block_size,
         "train_a_mean": mean_a, "train_b_mean": mean_b,
         "train_a_last": last_a, "train_b_last": last_b,
-        "wall_s": wall_s,
+        "wall_s": wall_s, "wall_a_s": first_s, "wall_b_s": wall_s - first_s,
         "peak_mem_gb": torch.cuda.max_memory_allocated(device) / 2**30 if device.type == "cuda" else 0.0,
         "parameters": sum(p.numel() for p in model.parameters()), "finite": int(finite),
     }
 
 
-def main():
+def parse_args(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     add_race_args(p, "nanogpt", 180, 30, "bf16")
     p.add_argument("--train-bin", default="data/train.bin")
@@ -190,7 +203,7 @@ def main():
     p.add_argument("--n-embd", type=int, default=384)
     p.add_argument("--weight-decay", type=float, default=0.1)
     p.add_argument("--aux-lr", type=float, default=3e-4)
-    args = p.parse_args()
+    args = p.parse_args(argv)
     if min(args.n_layer, args.n_embd, args.n_head, args.block_size, args.batch_size,
            args.eval_iters) <= 0 or args.n_embd % args.n_head:
         p.error("dimensions must be positive and n_embd divisible by n_head")
@@ -198,7 +211,12 @@ def main():
                                          args.val_bin, args.val_bin_b)]
     if len(set(files)) != 4 or not all(f.is_file() for f in files):
         p.error("provide four distinct train/validation files for domains A and B")
-    race(args, run, "val_loss", [0.003, 0.01, 0.03], [1e-4, 3e-4, 1e-3])
+    return args
+
+
+def main():
+    args = parse_args()
+    race(args, run, METRIC, MUON_LRS, ADAM_LRS)
 
 
 if __name__ == "__main__":
