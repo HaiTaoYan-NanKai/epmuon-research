@@ -1,0 +1,10 @@
+{
+  "CosseratMuon": 0.008,
+  "MoriZwanzigMuon": 0.008,
+  "Muon_NS5": 0.008,
+  "Nesterov_Muon_NS5": 0.008,
+  "dual+_NS5": 0.002,
+  "SoftMusec_NS5": 0.008,
+  "CautiousMuon_NS5": 0.002,
+  "AdamW": 0.0016
+}
