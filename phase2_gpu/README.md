@@ -1,6 +1,8 @@
 # Round 16 · GPU 竞速
 
-## 6 × RTX 3090 推荐入口
+**第二十一步**　[MoriZwanzigMuon 的 PINN 四组分层实验与六卡启动](STEP21.md) · [Round 16 正式结果与研究裁决](../experiments/round16/README.md)。新入口为 `bash run_step21.sh --plan`，无需下载语料。
+
+## Round 16 原六卡入口
 
 NanoGPT 开跑前请按[数据来源、离线验收与复现步骤](DATA.md)核对 FineWeb-Edu 双域切片。
 
@@ -30,7 +32,7 @@ python -m pip install -r requirements-data.txt && python prepare_data.py && pyth
 | PINN | FP32，8 层宽 128 正弦 MLP。单位方形反平面剪切 Helmholtz 方程 −Δu−(6.5π)²u=f，齐次 Dirichlet，真解为 (1,1) 模态加半幅 (8,8) 模态。每个 LR 20 秒，确认每次 120 秒，比较 128² 网格相对 L2。 |
 | NanoGPT | BF16，26,513,664 参数，4 层、6 头、上下文 256。每个 LR 30 秒，确认每次 180 秒，训练时间过半切域，比较最终两域等权验证交叉熵。另记两域步数、损失、总 token 和峰值显存。 |
 
-[FineWeb-Edu](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) 的 sample-10BT 按教育评分 3 和 ≥4 分域。每域 800 万训练 token、262144 验证 token，验证前 1/4 专用于调参，按文档隔离。可用 `python prepare_data.py --parquet /path/*.parquet` 读取本地同格式分片。仅上传代码，语料和结果保留在本地。
+[FineWeb-Edu](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) 的 sample-10BT 按教育评分 3 和 ≥4 分域。每域 800 万训练 token、262144 验证 token，验证前 1/4 专用于调参，按文档隔离。可用 `python prepare_data.py --parquet /path/*.parquet` 读取本地同格式分片。训练语料留在本地，正式实验已公开脱敏结果。
 
 **一致性**　两主线与五条矩阵基线共享同一五次多项式迭代 5 次，状态 FP32。AdamW 独立参照。SoftMusec 用增广矩阵 [M, DI] 的 NS5 左块近似逐奇异值软截断并回写动量，固定 D 依次为 0.125、0.01、0.001，参数更新用裁剪动量除以 D。无逐步 RMS 配平。偏置统一 AdamW，GPT 的嵌入与归一化也统一 AdamW。
 
