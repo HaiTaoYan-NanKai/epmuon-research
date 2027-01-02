@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="424" viewBox="0 0 1120 424">
+<title>两条轨道的网格最大绝对误差</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="30" y="42" font-size="24" fill="#162e49" font-weight="700" text-anchor="start">隐藏层使用 Mori 的两组，网格峰值在每个种子内都更低</text>
+<text x="30" y="76" font-size="16" fill="#4a6074" font-weight="400" text-anchor="start">128 × 128 中点网格最大绝对误差，越低越好</text>
+<circle cx="762.0" cy="70.0" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<text x="774" y="76" font-size="17" fill="#162e49" font-weight="400" text-anchor="start">00</text>
+<rect x="840" y="65" width="10" height="10" fill="#245ea4"/>
+<text x="857" y="76" font-size="17" fill="#162e49" font-weight="400" text-anchor="start">01</text>
+<circle cx="928.0" cy="70.0" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<text x="940" y="76" font-size="17" fill="#162e49" font-weight="400" text-anchor="start">10</text>
+<rect x="1006" y="65" width="10" height="10" fill="#00796c"/>
+<text x="1023" y="76" font-size="17" fill="#162e49" font-weight="400" text-anchor="start">11</text>
+<text x="303" y="121" font-size="19" fill="#162e49" font-weight="700" text-anchor="middle">固定 3,000 步</text>
+<path d="M80.0 360.0 L526.0 360.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="70" y="365.0" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.00</text>
+<path d="M80.0 300.0 L526.0 300.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="70" y="305.0" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.05</text>
+<path d="M80.0 240.0 L526.0 240.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="70" y="245.0" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.10</text>
+<path d="M80.0 180.0 L526.0 180.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="70" y="184.99999999999997" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.15</text>
+<text x="117" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1300</text>
+<path d="M117.0 230.0 L117.0 294.7" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="110.0" cy="226.1" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="119" y="225.0" width="10" height="10" fill="#245ea4"/>
+<circle cx="110.0" cy="294.7" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="119" y="302.3" width="10" height="10" fill="#00796c"/>
+<text x="191" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1301</text>
+<path d="M191.0 263.4 L191.0 301.0" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="184.0" cy="263.4" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="193" y="246.4" width="10" height="10" fill="#245ea4"/>
+<circle cx="184.0" cy="312.5" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="193" y="296.0" width="10" height="10" fill="#00796c"/>
+<text x="265" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1302</text>
+<path d="M265.0 277.7 L265.0 298.1" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="258.0" cy="277.7" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="267" y="259.5" width="10" height="10" fill="#245ea4"/>
+<circle cx="258.0" cy="298.1" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="267" y="294.9" width="10" height="10" fill="#00796c"/>
+<text x="339" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1303</text>
+<path d="M339.0 217.9 L339.0 275.7" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="332.0" cy="217.9" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="341" y="208.6" width="10" height="10" fill="#245ea4"/>
+<circle cx="332.0" cy="279.5" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="341" y="270.7" width="10" height="10" fill="#00796c"/>
+<text x="413" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1304</text>
+<path d="M413.0 185.8 L413.0 278.9" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="406.0" cy="185.8" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="415" y="158.1" width="10" height="10" fill="#245ea4"/>
+<circle cx="406.0" cy="278.9" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="415" y="306.7" width="10" height="10" fill="#00796c"/>
+<text x="487" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1305</text>
+<path d="M487.0 243.5 L487.0 299.7" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="480.0" cy="243.5" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="489" y="204.3" width="10" height="10" fill="#245ea4"/>
+<circle cx="480.0" cy="299.7" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="489" y="303.3" width="10" height="10" fill="#00796c"/>
+<text x="847" y="121" font-size="19" fill="#162e49" font-weight="700" text-anchor="middle">等时间 120 秒</text>
+<path d="M624.0 360.0 L1070.0 360.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="614" y="365.0" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.00</text>
+<path d="M624.0 300.0 L1070.0 300.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="614" y="305.0" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.05</text>
+<path d="M624.0 240.0 L1070.0 240.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="614" y="245.0" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.10</text>
+<path d="M624.0 180.0 L1070.0 180.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="614" y="184.99999999999997" font-size="14" fill="#4a6074" font-weight="400" text-anchor="end">0.15</text>
+<text x="661" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1300</text>
+<path d="M661.0 225.0 L661.0 302.6" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="654.0" cy="225.0" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="663" y="184.8" width="10" height="10" fill="#245ea4"/>
+<circle cx="654.0" cy="302.6" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="663" y="317.7" width="10" height="10" fill="#00796c"/>
+<text x="735" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1301</text>
+<path d="M735.0 292.4 L735.0 302.4" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="728.0" cy="292.4" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="737" y="245.8" width="10" height="10" fill="#245ea4"/>
+<circle cx="728.0" cy="302.4" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="737" y="312.6" width="10" height="10" fill="#00796c"/>
+<text x="809" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1302</text>
+<path d="M809.0 295.0 L809.0 308.5" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="802.0" cy="295.0" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="811" y="269.3" width="10" height="10" fill="#245ea4"/>
+<circle cx="802.0" cy="313.7" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="811" y="303.5" width="10" height="10" fill="#00796c"/>
+<text x="883" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1303</text>
+<path d="M883.0 232.1 L883.0 288.7" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="876.0" cy="232.1" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="885" y="226.6" width="10" height="10" fill="#245ea4"/>
+<circle cx="876.0" cy="298.5" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="885" y="283.7" width="10" height="10" fill="#00796c"/>
+<text x="957" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1304</text>
+<path d="M957.0 239.8 L957.0 286.6" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="950.0" cy="236.8" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="959" y="234.8" width="10" height="10" fill="#245ea4"/>
+<circle cx="950.0" cy="286.6" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="959" y="290.6" width="10" height="10" fill="#00796c"/>
+<text x="1031" y="388" font-size="15" fill="#4a6074" font-weight="400" text-anchor="middle">1305</text>
+<path d="M1031.0 244.8 L1031.0 294.5" stroke="#a4b5c3" stroke-width="2"/>
+<circle cx="1024.0" cy="244.8" r="6" fill="#245ea4" stroke="white" stroke-width="1"/>
+<rect x="1033" y="209.6" width="10" height="10" fill="#245ea4"/>
+<circle cx="1024.0" cy="321.8" r="6" fill="#00796c" stroke="white" stroke-width="1"/>
+<rect x="1033" y="289.5" width="10" height="10" fill="#00796c"/>
+</g></svg>

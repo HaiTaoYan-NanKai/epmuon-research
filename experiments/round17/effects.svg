@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="622" viewBox="0 0 1120 622">
+<title>六个种子的分层误差比</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="30" y="42" font-size="26" fill="#162e49" font-weight="700" text-anchor="start">逐种子的相对 L2 误差比</text>
+<text x="30" y="74" font-size="16" fill="#4a6074" font-weight="400" text-anchor="start">每行六个圆点按种子 1300 至 1305 从上到下微移。菱形和右侧数值为几何均值。横轴为对数刻度。</text>
+<rect x="18" y="137" width="1084" height="49" fill="#f0f8f6"/>
+<text x="30" y="167" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">10 / 00    只换隐藏层</text>
+<rect x="18" y="187" width="1084" height="49" fill="#f0f8f6"/>
+<text x="30" y="217" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">11 / 01    再换隐藏层</text>
+<path d="M18.0 236.0 L1102.0 236.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="30" y="267" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">01 / 00    只换首尾层</text>
+<text x="30" y="317" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">11 / 10    再换首尾层</text>
+<text x="30" y="367" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">11 / 00    全网替换</text>
+<path d="M18.0 386.0 L1102.0 386.0" stroke="#d5dfe8" stroke-width="1"/>
+<rect x="18" y="387" width="1084" height="49" fill="#f0f8f6"/>
+<text x="30" y="417" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">H    隐藏层主效应</text>
+<text x="30" y="467" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">E    首尾层主效应</text>
+<path d="M18.0 486.0 L1102.0 486.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="30" y="517" font-size="17" fill="#162e49" font-weight="500" text-anchor="start">I     交互项（比值之比）</text>
+<text x="424" y="114" font-size="20" fill="#162e49" font-weight="700" text-anchor="middle">固定 3,000 步</text>
+<path d="M266.1 134.0 L266.1 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="266" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">0.33</text>
+<path d="M340.5 134.0 L340.5 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="341" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M413.2 134.0 L413.2 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="413" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">0.75</text>
+<path d="M464.8 134.0 L464.8 536.0" stroke="#4a6074" stroke-width="1.7"/>
+<text x="465" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">1</text>
+<path d="M537.4 134.0 L537.4 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="537" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">1.5</text>
+<path d="M589.0 134.0 L589.0 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="589" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">2</text>
+<circle cx="461.2" cy="143.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="479.9" cy="148.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="494.8" cy="154.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="439.5" cy="159.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="426.7" cy="165.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="466.1" cy="170.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M461.4 171 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="167" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.981</text>
+<circle cx="327.6" cy="193.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="416.4" cy="198.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="433.3" cy="204.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="298.1" cy="209.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="273.0" cy="215.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="393.1" cy="220.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<path d="M356.9 221 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="217" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.548</text>
+<circle cx="496.9" cy="243.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="545.0" cy="248.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="472.8" cy="254.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="578.3" cy="259.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="538.2" cy="265.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="539.4" cy="270.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M528.4 271 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="267" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">1.426</text>
+<circle cx="363.3" cy="293.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="481.5" cy="298.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="411.3" cy="304.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="436.9" cy="309.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="384.4" cy="315.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="466.4" cy="320.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M424.0 321 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="317" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.796</text>
+<circle cx="359.7" cy="343.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="496.6" cy="348.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="441.3" cy="354.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="411.6" cy="359.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="346.4" cy="365.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="467.7" cy="370.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M420.6 371 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="367" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.781</text>
+<circle cx="394.4" cy="393.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="448.2" cy="398.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="464.0" cy="404.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="368.8" cy="409.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="349.8" cy="415.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="429.6" cy="420.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<path d="M409.1 421 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="417" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.733</text>
+<circle cx="430.1" cy="443.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="513.2" cy="448.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="442.0" cy="454.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="507.6" cy="459.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="461.3" cy="465.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="502.9" cy="470.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M476.2 471 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="467" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">1.066</text>
+<circle cx="331.2" cy="493.0" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="401.2" cy="498.5" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="403.2" cy="504.0" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="323.3" cy="509.5" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="311.0" cy="515.0" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="391.8" cy="520.5" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<path d="M360.3 521 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="660" y="517" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.558</text>
+<text x="862" y="114" font-size="20" fill="#162e49" font-weight="700" text-anchor="middle">等时间 120 秒</text>
+<path d="M704.1 134.0 L704.1 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="704" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">0.33</text>
+<path d="M778.5 134.0 L778.5 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="779" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M851.2 134.0 L851.2 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="851" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">0.75</text>
+<path d="M902.8 134.0 L902.8 536.0" stroke="#4a6074" stroke-width="1.7"/>
+<text x="903" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">1</text>
+<path d="M975.4 134.0 L975.4 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="975" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">1.5</text>
+<path d="M1027.0 134.0 L1027.0 536.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="1027" y="558" font-size="15" fill="#4a6074" font-weight="500" text-anchor="middle">2</text>
+<circle cx="817.2" cy="143.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="912.2" cy="148.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="871.4" cy="154.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="839.8" cy="159.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="847.0" cy="165.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="777.3" cy="170.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<path d="M844.1 171 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="167" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.721</text>
+<circle cx="700.6" cy="193.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="856.6" cy="198.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="814.2" cy="204.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="847.4" cy="209.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="820.0" cy="215.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="824.5" cy="220.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<path d="M810.5 221 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="217" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.598</text>
+<circle cx="971.4" cy="243.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="929.1" cy="248.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="947.2" cy="254.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="922.3" cy="259.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="919.0" cy="265.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="940.7" cy="270.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M938.3 271 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="267" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">1.219</text>
+<circle cx="854.8" cy="293.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="873.5" cy="298.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="890.0" cy="304.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="929.9" cy="309.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="892.1" cy="315.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="987.8" cy="320.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M904.7 321 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="317" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">1.011</text>
+<circle cx="769.2" cy="343.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="882.9" cy="348.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="858.7" cy="354.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="866.9" cy="359.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="836.3" cy="365.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="862.4" cy="370.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<path d="M846.0 371 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="367" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.729</text>
+<circle cx="758.9" cy="393.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="884.4" cy="398.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="842.8" cy="404.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="843.6" cy="409.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="833.5" cy="415.0" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="800.9" cy="420.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<path d="M827.3 421 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="417" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.656</text>
+<circle cx="913.1" cy="443.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="901.3" cy="448.5" r="4.0" fill="#00796c" stroke="white" stroke-width="1"/>
+<circle cx="918.6" cy="454.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="926.1" cy="459.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="905.5" cy="465.0" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<circle cx="964.2" cy="470.5" r="4.0" fill="#bd531d" stroke="white" stroke-width="1"/>
+<path d="M921.5 471 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="467" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">1.110</text>
+<circle cx="786.2" cy="493.0" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="847.2" cy="498.5" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="845.6" cy="504.0" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="910.3" cy="509.5" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="875.8" cy="515.0" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<circle cx="949.9" cy="520.5" r="4.0" fill="#245ea4" stroke="white" stroke-width="1"/>
+<path d="M869.2 521 l6 6 -6 6 -6 -6Z" fill="#162e49" stroke="white" stroke-width="1.4"/>
+<text x="1098" y="517" font-size="17" fill="#162e49" font-weight="700" text-anchor="end">0.829</text>
+<text x="30" y="598" font-size="16" fill="#4a6074" font-weight="400" text-anchor="start">前七行小于 1 表示误差更低。交互项小于 1 表示首尾层用 Mori 时，换入隐藏层 Mori 的相对效果更好。</text>
+</g></svg>
